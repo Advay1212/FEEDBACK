@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feedback App</title>
+</head>
+<body>
+    <h1>Feedback Application</h1>
+    <form id="feedbackForm">
+        <input type="text" id="name" placeholder="Name" required><br><br>
+        <input type="email" id="email" placeholder="Email" required><br><br>
+        <textarea id="message" placeholder="Message" required></textarea><br><br>
+        <button type="submit">Submit Feedback</button>
+    </form>
+    <div id="feedback-list"></div>
+    
+    <script>
+        document.getElementById('feedbackForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const feedback = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                message: document.getElementById('message').value
+            };
+            await fetch('/api/feedback/', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify(feedback)
+            });
+            loadFeedback();
+        });
+        
+        async function loadFeedback() {
+            const response = await fetch('/api/feedback/');
+            const feedbacks = await response.json();
+            document.getElementById('feedback-list').innerHTML = feedbacks.map(f => 
+                `<div><strong>${f.name}</strong>: ${f.message}</div>`
+            ).join('');
+        }
+        
+        loadFeedback();
+    </script>
+</body>
+</html>
