@@ -1,0 +1,106 @@
+2025-10-01 12:20:45,749 - feedback_app - ERROR - Error connecting to MySQL: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:20:45,750 - feedback_app - ERROR - Error creating tables: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:20:45,750 - feedback_app - ERROR - Failed to initialize database: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:20:51,512 - feedback_app - INFO - Retrieved 0 feedback entries
+2025-10-01 12:21:08,153 - feedback_app - INFO - Retrieved 0 feedback entries
+2025-10-01 12:21:17,810 - feedback_app - INFO - Retrieved 0 feedback entries
+2025-10-01 12:22:01,062 - feedback_app - INFO - Retrieved 0 feedback entries
+2025-10-01 12:22:11,798 - feedback_app - INFO - Retrieved 0 feedback entries
+2025-10-01 12:23:05,281 - feedback_app - INFO - Feedback created: a987f397-b8af-4e11-a7c5-1ed2a5e5006f
+2025-10-01 12:23:45,385 - feedback_app - ERROR - Error connecting to MySQL: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:23:45,385 - feedback_app - ERROR - Error getting user by email: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:23:45,417 - feedback_app - ERROR - Error connecting to MySQL: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:23:45,417 - feedback_app - ERROR - Error creating user: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:24:17,638 - feedback_app - ERROR - Error connecting to MySQL: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:24:17,638 - feedback_app - ERROR - Error getting user by email: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:24:17,667 - feedback_app - ERROR - Error connecting to MySQL: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:24:17,668 - feedback_app - ERROR - Error creating user: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:24:38,159 - feedback_app - ERROR - Error connecting to MySQL: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:24:38,159 - feedback_app - ERROR - Error getting user by email: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:24:38,174 - feedback_app - ERROR - Error connecting to MySQL: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:24:38,175 - feedback_app - ERROR - Error creating user: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:25:54,752 - feedback_app - ERROR - Error connecting to MySQL: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:25:54,752 - feedback_app - ERROR - Error getting user by email: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:25:54,771 - feedback_app - ERROR - Error connecting to MySQL: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:25:54,772 - feedback_app - ERROR - Error creating user: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:26:22,188 - feedback_app - ERROR - Error connecting to MySQL: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:26:22,189 - feedback_app - ERROR - Error getting user by email: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:26:42,392 - feedback_app - ERROR - Error connecting to MySQL: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:26:42,392 - feedback_app - ERROR - Error getting user by email: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:26:42,413 - feedback_app - ERROR - Error connecting to MySQL: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:26:42,413 - feedback_app - ERROR - Error creating user: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:27:08,149 - feedback_app - ERROR - Error connecting to MySQL: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:27:08,149 - feedback_app - ERROR - Error getting user by email: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:27:08,167 - feedback_app - ERROR - Error connecting to MySQL: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:27:08,167 - feedback_app - ERROR - Error creating user: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:29:50,712 - feedback_app - ERROR - Error connecting to MySQL: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-10-01 12:30:31,472 - feedback_app - INFO - Users table created successfully
+2025-10-01 12:30:31,472 - feedback_app - INFO - Database tables initialized successfully
+2025-10-01 12:31:20,116 - feedback_app - INFO - Users table created successfully
+2025-10-01 12:31:20,123 - feedback_app - INFO - Database tables initialized successfully
+2025-10-01 12:31:32,465 - feedback_app - INFO - Retrieved 0 feedback entries
+2025-10-01 12:32:10,389 - feedback_app - INFO - Feedback created: e2057af6-2b36-4140-9c75-0417a2c7d116
+2025-10-01 12:32:45,850 - feedback_app - INFO - User registered: 8b0d14d4-1e7a-438f-aace-b4b5aeba7964
+2025-10-01 12:33:16,388 - feedback_app - INFO - User logged in: 8b0d14d4-1e7a-438f-aace-b4b5aeba7964
+2025-10-01 12:35:41,595 - feedback_app - INFO - CSV analysis requested for file: sample_feedback.csv
+2025-10-01 12:35:43,583 - feedback_app - ERROR - CSV analysis failed for sample_feedback.csv: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2025-10-01 12:37:21,576 - feedback_app - INFO - CSV analysis requested for file: sample_feedback.csv
+2025-10-01 12:37:21,889 - feedback_app - ERROR - CSV analysis failed for sample_feedback.csv: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2025-10-01 12:37:25,753 - feedback_app - INFO - CSV analysis requested for file: sample_feedback.csv
+2025-10-01 12:37:34,792 - feedback_app - ERROR - CSV analysis failed for sample_feedback.csv: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2025-10-01 13:20:27,094 - feedback_app - INFO - Users table created successfully
+2025-10-01 13:20:27,096 - feedback_app - INFO - Database tables initialized successfully
+2025-10-01 13:20:29,008 - feedback_app - INFO - Users table created successfully
+2025-10-01 13:20:29,009 - feedback_app - INFO - Database tables initialized successfully
+2025-10-01 13:20:53,386 - feedback_app - INFO - Users table created successfully
+2025-10-01 13:20:53,386 - feedback_app - INFO - Database tables initialized successfully
+2025-10-01 13:20:56,344 - feedback_app - INFO - Users table created successfully
+2025-10-01 13:20:56,345 - feedback_app - INFO - Database tables initialized successfully
+2025-10-01 13:21:17,588 - feedback_app - INFO - Users table created successfully
+2025-10-01 13:21:17,590 - feedback_app - INFO - Database tables initialized successfully
+2025-10-01 13:23:56,050 - feedback_app - INFO - User registered: cf0c76ca-8d16-4982-a79c-308ac7e48d3a
+2025-10-01 13:24:12,286 - feedback_app - INFO - User logged in: cf0c76ca-8d16-4982-a79c-308ac7e48d3a
+2025-10-01 13:27:04,266 - feedback_app - INFO - User logged in: cf0c76ca-8d16-4982-a79c-308ac7e48d3a
+2025-10-01 13:27:17,148 - feedback_app - INFO - Users table created successfully
+2025-10-01 13:27:17,148 - feedback_app - INFO - Database tables initialized successfully
+2025-10-01 13:27:46,068 - feedback_app - INFO - Users table created successfully
+2025-10-01 13:27:46,068 - feedback_app - INFO - Database tables initialized successfully
+2025-10-01 13:27:58,341 - feedback_app - INFO - User logged in: cf0c76ca-8d16-4982-a79c-308ac7e48d3a
+2025-10-01 13:30:01,594 - feedback_app - INFO - Users table created successfully
+2025-10-01 13:30:01,594 - feedback_app - INFO - Database tables initialized successfully
+2025-10-01 13:30:39,353 - feedback_app - INFO - Users table created successfully
+2025-10-01 13:30:39,353 - feedback_app - INFO - Database tables initialized successfully
+2025-10-01 13:30:57,769 - feedback_app - INFO - Users table created successfully
+2025-10-01 13:30:57,771 - feedback_app - INFO - Database tables initialized successfully
+2025-10-01 13:31:05,048 - feedback_app - INFO - User logged in: cf0c76ca-8d16-4982-a79c-308ac7e48d3a
+2025-10-01 13:31:28,087 - feedback_app - INFO - CSV analysis requested for file: sample_feedback.csv
+2025-10-01 13:31:38,445 - feedback_app - INFO - CSV analysis completed for sample_feedback.csv
+2025-10-01 19:53:04,929 - feedback_app - INFO - Users table created successfully
+2025-10-01 19:53:04,929 - feedback_app - INFO - Database tables initialized successfully
+2025-10-01 19:54:25,723 - feedback_app - INFO - User logged in: cf0c76ca-8d16-4982-a79c-308ac7e48d3a
+2025-10-01 19:55:03,834 - feedback_app - INFO - CSV analysis requested for file: sample_feedback.csv
+2025-10-01 19:55:22,298 - feedback_app - INFO - CSV analysis completed for sample_feedback.csv

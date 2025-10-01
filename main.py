@@ -4,6 +4,8 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.responses import FileResponse
 from app.controllers import feedback_controller, user_controller, analysis_controller
 from fastapi.middleware.cors import CORSMiddleware
+from app.config.database import db_config
+from app.utils.logs_utils import app_logger
 
 # Create the FastAPI app instance
 app = FastAPI(
@@ -11,6 +13,15 @@ app = FastAPI(
     description="A simple API to collect and display user feedback.",
     version="1.0.0"
 )
+
+@app.on_event("startup")
+async def startup_event():
+    """Initialize database tables on startup."""
+    try:
+        db_config.create_tables()
+        app_logger.info("Database tables initialized successfully")
+    except Exception as e:
+        app_logger.error(f"Failed to initialize database: {e}")
 
 # Configure CORS (Cross-Origin Resource Sharing)
 # This allows the frontend to communicate with the backend
@@ -35,3 +46,8 @@ app.include_router(analysis_controller.router, prefix="/api")
 async def read_root():
     """Serves the main HTML page for the feedback application."""
     return FileResponse('static/index.html')
+
+@app.get("/health")
+async def health_check():
+    """Health check endpoint."""
+    return {"status": "healthy", "message": "Feedback API is running"}

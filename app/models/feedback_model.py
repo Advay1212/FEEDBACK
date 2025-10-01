@@ -5,8 +5,8 @@ from datetime import datetime
 class FeedbackBase(BaseModel):
     """Base model with common feedback fields."""
     name: str = Field(..., min_length=2, max_length=50, description="Submitter's name")
-    message: str = Field(..., min_length=10, max_length=500, description="The feedback content")
-    rating: int = Field(..., ge=1, le=5, description="Rating from 1 to 5")
+    email: str = Field(..., description="Submitter's email")
+    message: str = Field(..., min_length=1, max_length=500, description="The feedback content")
 
 class FeedbackCreate(FeedbackBase):
     """Model used for creating new feedback (request body)."""
@@ -19,5 +19,10 @@ class FeedbackRead(FeedbackBase):
 
     class Config:
         from_attributes = True # Allows creating model from ORM objects
+
+class FeedbackInDB(FeedbackBase):
+    """Model used for database storage."""
+    id: str
+    timestamp: datetime
 
 
