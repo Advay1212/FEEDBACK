@@ -42,12 +42,17 @@ class DatabaseConfig:
                 id VARCHAR(36) PRIMARY KEY,
                 name VARCHAR(50) NOT NULL,
                 email VARCHAR(100) UNIQUE NOT NULL,
+<<<<<<< HEAD
                 password_hash VARCHAR(128) NOT NULL,
+=======
+                password_hash VARCHAR(255) NOT NULL,
+>>>>>>> ebff1e4dad52c1b33c26c6481f14942948ada5ba
                 created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
                 updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
             )
             """
             cursor.execute(create_users_table)
+<<<<<<< HEAD
             
             # Create feedback table
             create_feedback_table = """
@@ -63,6 +68,10 @@ class DatabaseConfig:
             
             connection.commit()
             app_logger.info("Database tables created successfully")
+=======
+            connection.commit()
+            app_logger.info("Users table created successfully")
+>>>>>>> ebff1e4dad52c1b33c26c6481f14942948ada5ba
             
         except Error as e:
             app_logger.error(f"Error creating tables: {e}")

@@ -1,6 +1,7 @@
 fastapi
 uvicorn
 python-multipart
+<<<<<<< HEAD
 pytz
 mysql-connector-python
 python-dotenv
@@ -10,3 +11,6 @@ email-validator
 plotly
 streamlit
 requests
+=======
+pytz
+>>>>>>> ebff1e4dad52c1b33c26c6481f14942948ada5ba

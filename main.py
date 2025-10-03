@@ -1,7 +1,11 @@
 # main.py
 from fastapi import FastAPI
 from fastapi.staticfiles import StaticFiles
+<<<<<<< HEAD
 from fastapi.responses import FileResponse, Response
+=======
+from fastapi.responses import FileResponse
+>>>>>>> ebff1e4dad52c1b33c26c6481f14942948ada5ba
 from app.controllers import feedback_controller, user_controller, analysis_controller
 from fastapi.middleware.cors import CORSMiddleware
 from app.config.database import db_config
@@ -51,8 +55,11 @@ async def read_root():
 async def health_check():
     """Health check endpoint."""
     return {"status": "healthy", "message": "Feedback API is running"}
+<<<<<<< HEAD
 
 @app.get("/favicon.ico", include_in_schema=False)
 async def favicon():
     """Return 204 for favicon requests to avoid 404 errors."""
     return Response(status_code=204)
+=======
+>>>>>>> ebff1e4dad52c1b33c26c6481f14942948ada5ba

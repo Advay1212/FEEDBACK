@@ -1,6 +1,7 @@
 from mysql.connector import Error
 from app.config.database import db_config
 from app.utils.logs_utils import app_logger
+<<<<<<< HEAD
 import uuid
 import hashlib
 import secrets
@@ -27,6 +28,22 @@ class UserDAO:
         password_hash = hashlib.sha256((plain_password + salt).encode('utf-8')).hexdigest()
         # Compare hashes
         return password_hash == stored_hash
+=======
+from passlib.context import CryptContext
+import uuid
+from typing import Optional, List, Dict
+
+pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
+
+class UserDAO:
+    @staticmethod
+    def hash_password(password: str) -> str:
+        return pwd_context.hash(password)
+    
+    @staticmethod
+    def verify_password(plain_password: str, hashed_password: str) -> bool:
+        return pwd_context.verify(plain_password, hashed_password)
+>>>>>>> ebff1e4dad52c1b33c26c6481f14942948ada5ba
     
     @staticmethod
     def create_user(name: str, email: str, password: str) -> Optional[Dict]:

@@ -1,0 +1,66 @@
+FastAPI Feedback Application
+This project is a simple feedback application built with FastAPI, following a layered architecture pattern (Controllers, Services, DAO).
+
+Project Structure
+.
+├── app/
+│   ├── __init__.py
+│   ├── controllers/
+│   │   ├── __init__.py
+│   │   └── feedback_controller.py
+│   ├── services/
+│   │   ├── __init__.py
+│   │   └── feedback_service.py
+│   ├── dao/
+│   │   ├── __init__.py
+│   │   └── feedback_dao.py
+│   ├── models/
+│   │   ├── __init__.py
+│   │   └── feedback_model.py
+│   └── utils/
+│       ├── __init__.py
+│       └── time_utils.py
+├── main.py
+├── requirements.txt
+└── static/
+    └── index.html
+
+Setup and Installation
+Clone the repository:
+
+git clone <repository-url>
+cd <repository-directory>
+
+Create and activate a virtual environment:
+
+# For macOS/Linux
+python3 -m venv venv
+source venv/bin/activate
+
+# For Windows
+python -m venv venv
+.\venv\Scripts\activate
+
+Install the dependencies:
+
+pip install -r requirements.txt
+
+How to Run the Application
+Start the FastAPI server:
+
+uvicorn main:app --reload
+
+The application will be running on http://127.0.0.1:8000.
+
+Access the application:
+
+API Docs: Navigate to http://127.0.0.1:8000/docs to see the interactive Swagger UI documentation.
+
+Webpage: Navigate to http://127.0.0.1:8000/ to use the feedback web application.
+
+API Endpoints
+GET /: Serves the main feedback webpage (index.html).
+
+POST /feedback/: Submits new feedback.
+
+GET /feedback/: Retrieves all existing feedback.

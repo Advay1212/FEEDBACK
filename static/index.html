@@ -65,8 +65,12 @@
         <div class="container">
             <h3>Analyze Feedback</h3>
             <input type="file" id="csvFile" accept=".csv">
+<<<<<<< HEAD
             <button onclick="analyzeFeedback()">Analyze CSV (JSON)</button>
             <button onclick="analyzeFeedbackWithGraphs()">Analyze CSV with Graphs</button>
+=======
+            <button onclick="analyzeFeedback()">Analyze CSV</button>
+>>>>>>> ebff1e4dad52c1b33c26c6481f14942948ada5ba
             <div id="analysisResult"></div>
         </div>
     </div>
@@ -216,6 +220,7 @@
                 document.getElementById('analysisResult').innerHTML = '<p class="error">Analysis failed</p>';
             }
         }
+<<<<<<< HEAD
         
         async function analyzeFeedbackWithGraphs() {
             const fileInput = document.getElementById('csvFile');
@@ -255,6 +260,8 @@
                 document.getElementById('analysisResult').innerHTML = '<p class="error">Analysis failed</p>';
             }
         }
+=======
+>>>>>>> ebff1e4dad52c1b33c26c6481f14942948ada5ba
     </script>
 </body>
 </html>

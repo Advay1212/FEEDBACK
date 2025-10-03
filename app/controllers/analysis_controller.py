@@ -1,5 +1,8 @@
 from fastapi import APIRouter, UploadFile, File, HTTPException
+<<<<<<< HEAD
 from fastapi.responses import HTMLResponse
+=======
+>>>>>>> ebff1e4dad52c1b33c26c6481f14942948ada5ba
 from app.services.analysis_service import AnalysisService
 from app.utils.logs_utils import app_logger
 import tempfile
@@ -31,6 +34,7 @@ async def analyze_feedback_csv(file: UploadFile = File(...)):
         raise HTTPException(status_code=500, detail=f"Analysis failed: {str(e)}")
     finally:
         # Clean up temporary file
+<<<<<<< HEAD
         os.unlink(temp_file_path)
 
 @router.post("/analyze-feedback-html/", response_class=HTMLResponse)
@@ -138,4 +142,6 @@ async def analyze_feedback_csv_html(file: UploadFile = File(...)):
         app_logger.error(f"CSV analysis failed for {file.filename}: {str(e)}")
         raise HTTPException(status_code=500, detail=f"Analysis failed: {str(e)}")
     finally:
+=======
+>>>>>>> ebff1e4dad52c1b33c26c6481f14942948ada5ba
         os.unlink(temp_file_path)
