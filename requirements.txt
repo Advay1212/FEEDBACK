@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+pytz
+mysql-connector-python
+python-dotenv
+pandas
+google-generativeai
+email-validator
+plotly
+streamlit
+requests

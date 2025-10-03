@@ -1,0 +1,123 @@
+2025-10-03 23:04:20,531 - feedback_app - ERROR - Error connecting to MySQL: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:04:20,532 - feedback_app - ERROR - Error creating tables: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:04:20,532 - feedback_app - ERROR - Failed to initialize database: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:04:40,483 - feedback_app - ERROR - Error connecting to MySQL: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:04:40,483 - feedback_app - ERROR - Error getting user by email: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:05:00,197 - feedback_app - ERROR - Error connecting to MySQL: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:05:00,213 - feedback_app - ERROR - Error getting user by email: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:05:00,265 - feedback_app - ERROR - Error connecting to MySQL: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:05:00,265 - feedback_app - ERROR - Error creating user: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:05:00,266 - feedback_app - ERROR - UserDAO.create_user returned None
+2025-10-03 23:05:15,023 - feedback_app - ERROR - Error connecting to MySQL: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:05:15,024 - feedback_app - ERROR - Error getting user by email: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:05:15,058 - feedback_app - ERROR - Error connecting to MySQL: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:05:15,058 - feedback_app - ERROR - Error creating user: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:05:15,058 - feedback_app - ERROR - UserDAO.create_user returned None
+2025-10-03 23:05:15,856 - feedback_app - ERROR - Error connecting to MySQL: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:05:15,856 - feedback_app - ERROR - Error getting user by email: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:05:15,905 - feedback_app - ERROR - Error connecting to MySQL: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:05:15,905 - feedback_app - ERROR - Error creating user: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:05:15,905 - feedback_app - ERROR - UserDAO.create_user returned None
+2025-10-03 23:05:16,021 - feedback_app - ERROR - Error connecting to MySQL: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:05:16,021 - feedback_app - ERROR - Error getting user by email: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:05:16,072 - feedback_app - ERROR - Error connecting to MySQL: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:05:16,072 - feedback_app - ERROR - Error creating user: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:05:16,072 - feedback_app - ERROR - UserDAO.create_user returned None
+2025-10-03 23:05:16,236 - feedback_app - ERROR - Error connecting to MySQL: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:05:16,236 - feedback_app - ERROR - Error getting user by email: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:05:16,287 - feedback_app - ERROR - Error connecting to MySQL: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:05:16,287 - feedback_app - ERROR - Error creating user: 1049 (42000): Unknown database 'feedback_db'
+2025-10-03 23:05:16,287 - feedback_app - ERROR - UserDAO.create_user returned None
+2025-10-03 23:06:58,166 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:06:58,167 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:07:27,509 - feedback_app - ERROR - Unexpected error in register_user: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-10-03 23:07:49,684 - feedback_app - ERROR - Unexpected error in register_user: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-10-03 23:09:11,886 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:09:11,887 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:09:45,988 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:09:45,989 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:09:49,246 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:09:49,247 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:10:15,262 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:10:15,263 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:10:44,456 - feedback_app - ERROR - Unexpected error in register_user: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-10-03 23:11:30,250 - feedback_app - ERROR - Unexpected error in register_user: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-10-03 23:13:42,857 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:13:42,857 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:13:49,289 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:13:49,289 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:13:55,222 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:13:55,224 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:13:59,558 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:13:59,560 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:14:31,886 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:14:31,887 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:15:00,473 - feedback_app - ERROR - Unexpected error in register_user: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-10-03 23:15:20,921 - feedback_app - ERROR - Unexpected error in register_user: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-10-03 23:15:59,782 - feedback_app - ERROR - Unexpected error in register_user: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-10-03 23:16:32,843 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:16:32,843 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:16:41,419 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:16:41,419 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:16:47,111 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:16:47,111 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:17:27,605 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:17:27,607 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:17:54,096 - feedback_app - INFO - User registered: 7a9370c3-50a8-4f74-aacb-5319adf5bb14
+2025-10-03 23:18:08,845 - feedback_app - INFO - User logged in: 7a9370c3-50a8-4f74-aacb-5319adf5bb14
+2025-10-03 23:18:34,566 - feedback_app - INFO - CSV analysis requested for file: sample_feedback.csv
+2025-10-03 23:18:51,966 - feedback_app - INFO - CSV analysis completed for sample_feedback.csv
+2025-10-03 23:27:44,817 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:27:44,818 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:27:57,572 - feedback_app - INFO - User logged in: 7a9370c3-50a8-4f74-aacb-5319adf5bb14
+2025-10-03 23:28:14,342 - feedback_app - INFO - CSV analysis requested for file: sample_feedback.csv
+2025-10-03 23:28:37,945 - feedback_app - INFO - CSV analysis completed for sample_feedback.csv
+2025-10-03 23:29:35,773 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:29:35,774 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:29:51,564 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:29:51,564 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:30:14,182 - feedback_app - INFO - CSV analysis requested for file: sample_feedback.csv
+2025-10-03 23:30:28,052 - feedback_app - INFO - CSV analysis completed for sample_feedback.csv
+2025-10-03 23:31:03,612 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:31:03,612 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:31:13,612 - feedback_app - INFO - User logged in: 7a9370c3-50a8-4f74-aacb-5319adf5bb14
+2025-10-03 23:31:21,155 - feedback_app - INFO - CSV analysis requested for file: sample_feedback.csv
+2025-10-03 23:31:33,317 - feedback_app - INFO - CSV analysis completed for sample_feedback.csv
+2025-10-03 23:33:12,221 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:33:12,222 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:33:26,608 - feedback_app - INFO - User logged in: 7a9370c3-50a8-4f74-aacb-5319adf5bb14
+2025-10-03 23:33:34,200 - feedback_app - INFO - CSV analysis (HTML) requested for file: sample_feedback.csv
+2025-10-03 23:34:01,967 - feedback_app - INFO - CSV analysis requested for file: sample_feedback.csv
+2025-10-03 23:34:19,752 - feedback_app - INFO - CSV analysis completed for sample_feedback.csv
+2025-10-03 23:36:51,233 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:36:51,234 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:37:04,596 - feedback_app - INFO - User logged in: 7a9370c3-50a8-4f74-aacb-5319adf5bb14
+2025-10-03 23:37:12,788 - feedback_app - INFO - CSV analysis (HTML) requested for file: sample_feedback.csv
+2025-10-03 23:41:01,737 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:41:01,739 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:41:14,157 - feedback_app - INFO - User logged in: 7a9370c3-50a8-4f74-aacb-5319adf5bb14
+2025-10-03 23:41:21,028 - feedback_app - INFO - CSV analysis (HTML) requested for file: sample_feedback.csv
+2025-10-03 23:47:02,428 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:47:02,429 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:47:52,864 - feedback_app - INFO - User logged in: 7a9370c3-50a8-4f74-aacb-5319adf5bb14
+2025-10-03 23:48:13,264 - feedback_app - INFO - CSV analysis requested for file: sample_feedback.csv
+2025-10-03 23:48:30,427 - feedback_app - INFO - CSV analysis completed for sample_feedback.csv
+2025-10-03 23:51:04,872 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:51:04,872 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:51:20,034 - feedback_app - INFO - User logged in: 7a9370c3-50a8-4f74-aacb-5319adf5bb14
+2025-10-03 23:52:16,185 - feedback_app - INFO - CSV analysis requested for file: sample_feedback.csv
+2025-10-03 23:52:38,218 - feedback_app - INFO - CSV analysis completed for sample_feedback.csv
+2025-10-03 23:52:57,499 - feedback_app - INFO - CSV analysis requested for file: sample_feedback.csv
+2025-10-03 23:53:15,182 - feedback_app - INFO - CSV analysis completed for sample_feedback.csv
+2025-10-03 23:55:37,602 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:55:37,604 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:55:51,074 - feedback_app - INFO - User logged in: 7a9370c3-50a8-4f74-aacb-5319adf5bb14
+2025-10-03 23:56:04,323 - feedback_app - INFO - CSV analysis requested for file: sample_feedback.csv
+2025-10-03 23:56:20,561 - feedback_app - INFO - CSV analysis completed for sample_feedback.csv
+2025-10-03 23:57:42,955 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:57:42,956 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:58:17,343 - feedback_app - INFO - Database tables created successfully
+2025-10-03 23:58:17,344 - feedback_app - INFO - Database tables initialized successfully
+2025-10-03 23:58:31,140 - feedback_app - INFO - User logged in: 7a9370c3-50a8-4f74-aacb-5319adf5bb14
+2025-10-03 23:58:41,766 - feedback_app - INFO - CSV analysis requested for file: sample_feedback.csv
+2025-10-03 23:59:08,885 - feedback_app - INFO - CSV analysis completed for sample_feedback.csv

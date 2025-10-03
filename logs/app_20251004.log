@@ -1,0 +1,26 @@
+2025-10-04 00:00:08,274 - feedback_app - INFO - Database tables created successfully
+2025-10-04 00:00:08,274 - feedback_app - INFO - Database tables initialized successfully
+2025-10-04 00:00:17,048 - feedback_app - INFO - Database tables created successfully
+2025-10-04 00:00:17,050 - feedback_app - INFO - Database tables initialized successfully
+2025-10-04 00:01:18,386 - feedback_app - INFO - Database tables created successfully
+2025-10-04 00:01:18,387 - feedback_app - INFO - Database tables initialized successfully
+2025-10-04 00:01:31,769 - feedback_app - INFO - User logged in: 7a9370c3-50a8-4f74-aacb-5319adf5bb14
+2025-10-04 00:01:45,659 - feedback_app - INFO - CSV analysis requested for file: sample_feedback.csv
+2025-10-04 00:02:01,215 - feedback_app - INFO - CSV analysis completed for sample_feedback.csv
+2025-10-04 00:02:55,633 - feedback_app - INFO - Database tables created successfully
+2025-10-04 00:02:55,634 - feedback_app - INFO - Database tables initialized successfully
+2025-10-04 00:03:24,676 - feedback_app - INFO - Database tables created successfully
+2025-10-04 00:03:24,677 - feedback_app - INFO - Database tables initialized successfully
+2025-10-04 00:03:37,385 - feedback_app - INFO - User logged in: 7a9370c3-50a8-4f74-aacb-5319adf5bb14
+2025-10-04 00:03:50,701 - feedback_app - INFO - CSV analysis requested for file: sample_feedback.csv
+2025-10-04 00:04:08,341 - feedback_app - INFO - CSV analysis completed for sample_feedback.csv
+2025-10-04 00:06:53,888 - feedback_app - INFO - Database tables created successfully
+2025-10-04 00:06:53,889 - feedback_app - INFO - Database tables initialized successfully
+2025-10-04 00:07:06,830 - feedback_app - INFO - User logged in: 7a9370c3-50a8-4f74-aacb-5319adf5bb14
+2025-10-04 00:07:20,378 - feedback_app - INFO - CSV analysis requested for file: sample_feedback.csv
+2025-10-04 00:07:34,106 - feedback_app - INFO - CSV analysis completed for sample_feedback.csv
+2025-10-04 00:11:37,677 - feedback_app - INFO - Database tables created successfully
+2025-10-04 00:11:37,677 - feedback_app - INFO - Database tables initialized successfully
+2025-10-04 00:11:56,174 - feedback_app - INFO - User logged in: 7a9370c3-50a8-4f74-aacb-5319adf5bb14
+2025-10-04 00:12:08,267 - feedback_app - INFO - CSV analysis requested for file: sample_feedback.csv
+2025-10-04 00:12:29,882 - feedback_app - INFO - CSV analysis completed for sample_feedback.csv
